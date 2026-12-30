@@ -1,0 +1,181 @@
+{
+  "source_sha256": {
+    "arxiv_1111_3092_pdf": "e157fb1c672e809e19a33c6f286b7f6b3387a18050f8c54521c3ff5757f2a281",
+    "arxiv_2407_07534_pdf": "cd0c2f59e26cd978ced75732443ddb4b2a94c3ffe3b63711f419770da53b8b02",
+    "arxiv_2610_13975_pdf": "878b32860506f89444ec88274d8b630507b50c54d8b2d33f637333c50392f8d0",
+    "arxiv_1110_0402_pdf": "f7cdf89d43f5900e3bbcd0684b853d653960b9752d707ee34967ccc64f5bdc4b",
+    "arxiv_2609_02384_pdf": "356fc0aa43c32f9d692bf90cd6c4d609522fde3b907009e244b28314518c9668",
+    "arxiv_2609_00997_pdf": "3c3cc92559e9c351b5985af00bbf83b7909030eea556a82d990a34749ef39d4e",
+    "arxiv_2406_12461_pdf": "3cee933fc4dc5fefa13759d16bf4e02674646b4505cb47edae4b187f3a9d10f5",
+    "brakke_williams_html": "dc5edd4d37d254fd926d0deae9b0d8d5cd7ff8c797b44a6761c9a7bdd8ce83f1"
+  },
+  "n_checked_by_calculation": 10,
+  "n_flagged": 2,
+  "n_manual_reading_only": 8,
+  "checked_by_calculation": [
+    {
+      "id": "AUD-01",
+      "source": "arXiv:1111.3092v4 (Thm 1.1)",
+      "claim": "Convex normal tiling lower bound 24/sqrt(3)",
+      "reported": "13.8564",
+      "computed": "13.856406460551",
+      "abs_diff": "6.460551e-06",
+      "tol_abs": 0.0001,
+      "flagged": false,
+      "note": "Matches truncated 4-decimal display 13.8564..."
+    },
+    {
+      "id": "AUD-02",
+      "source": "arXiv:1111.3092v4 (Eq. 1)",
+      "claim": "Regular rhombic dodecahedron surface area 12*sqrt(2)",
+      "reported": "16.9705",
+      "computed": "16.970562748477",
+      "abs_diff": "6.274848e-05",
+      "tol_abs": 0.0001,
+      "flagged": false,
+      "note": "Exact is 16.9705627...; truncated display 16.9705..."
+    },
+    {
+      "id": "AUD-03",
+      "source": "arXiv:1111.3092v4 (Sec 1) & arXiv:2610.13975 (p. 2)",
+      "claim": "Regular dodecahedron of inradius 1 surface area",
+      "reported": "16.6508",
+      "computed": "16.650873085547",
+      "abs_diff": "7.308555e-05",
+      "tol_abs": 0.0001,
+      "flagged": false,
+      "note": "Exact is 16.6508731...; matches 16.6508..."
+    },
+    {
+      "id": "AUD-04",
+      "source": "arXiv:1111.3092v4 (p. 3, ref [6]) & PC-1624 card vs kenbrakke.com",
+      "claim": "Draped Williams cell area: Bezdek/card 16.95753 vs Brakke web 16.95745",
+      "reported": "16.95753",
+      "computed": "16.957450000000",
+      "abs_diff": "8.000000e-05",
+      "tol_abs": 5e-05,
+      "flagged": true,
+      "note": "DISCREPANCY: Bezdek's Nov 2011 personal communication (and the PC-1624 card suggestion) quotes 16.95753, whereas Brakke's own published Surface Evolver page reports 16.95745 (delta = 8.0e-5, 0.61% of the 0.01311 gain below 12*sqrt(2))."
+    },
+    {
+      "id": "AUD-05",
+      "source": "kenbrakke.com/evolver/examples/williams/williams-2-balls.htm",
+      "claim": "Original rhombic dodecahedron 12*sqrt(2) rounded to 5 decimals",
+      "reported": "16.97056",
+      "computed": "16.970562748477",
+      "abs_diff": "2.748477e-06",
+      "tol_abs": 1e-05,
+      "flagged": false,
+      "note": "Exact 16.9705627... rounds to 16.97056."
+    },
+    {
+      "id": "AUD-06",
+      "source": "arXiv:2407.07534v3 (Prop 5.3)",
+      "claim": "Truncated octahedron ratio I(T) = 4*(2*sqrt(3)+1)",
+      "reported": "17.856",
+      "computed": "17.856406460551",
+      "abs_diff": "4.064606e-04",
+      "tol_abs": 0.0005,
+      "flagged": false,
+      "note": "Exact 17.8564065...; truncated 17.856."
+    },
+    {
+      "id": "AUD-07",
+      "source": "arXiv:2407.07534v3 (Prop 5.3) vs Brakke Kelvin 17.82797",
+      "claim": "Lower bound 0.998 * I(T) vs reported Kelvin area 17.82797",
+      "reported": "17.82797",
+      "computed": "17.820693647630",
+      "abs_diff": "7.276352e-03",
+      "tol_abs": 0.005,
+      "flagged": true,
+      "note": "FLAGGED GAP: 0.998 * I(T) = 17.82069 is 0.00728 below Brakke's 17.82797 (consistent lower bound; exact Princen-Levinson Kelvin/TO ratio is ~0.99841)."
+    },
+    {
+      "id": "AUD-08",
+      "source": "arXiv:2610.13975v1 (p. 2)",
+      "claim": "Fixed-volume BCC bound + Gauss lattice bound 3 * 2^(1/3) * (1+2*sqrt(3))",
+      "reported": "16.873247",
+      "computed": "16.873246781345",
+      "abs_diff": "2.186547e-07",
+      "tol_abs": 1e-06,
+      "flagged": false,
+      "note": "Matches printed 16.873247 to 6 decimals (note: PDF kerning between '3' and '2^{1/3}' visually reads cleanly as 3*2^{1/3}, NOT 32^{1/3})."
+    },
+    {
+      "id": "AUD-09",
+      "source": "arXiv:2610.13975v1 (p. 2)",
+      "claim": "Percentage gap between 12*sqrt(2) and 3 * 2^(1/3) * (1+2*sqrt(3))",
+      "reported": "0.57",
+      "computed": "0.57343983563890",
+      "abs_diff": "3.439836e-03",
+      "tol_abs": 0.005,
+      "flagged": false,
+      "note": "Exact is 0.573440%, matching 'about 0.57%'."
+    },
+    {
+      "id": "AUD-10",
+      "source": "arXiv:2610.13975v1 (p. 2)",
+      "claim": "Regular rhombic dodecahedron rounded to 6 decimals",
+      "reported": "16.970563",
+      "computed": "16.970562748477",
+      "abs_diff": "2.515229e-07",
+      "tol_abs": 1e-06,
+      "flagged": false,
+      "note": "Matches printed 16.970563 to 6 decimals."
+    }
+  ],
+  "bibliographic_findings": [
+    {
+      "id": "BIB-01",
+      "source": "arXiv:2407.07534v3 (References [4] and [5], p. 11)",
+      "finding": "Duplicate bibliography entry: Bezdek, Mathematika 59 (2013), 23-30 appears identically as both [4] and [5]."
+    },
+    {
+      "id": "BIB-02",
+      "source": "arXiv:1111.3092v4 (p. 1)",
+      "finding": "PDF header shows LaTeX \\today compilation date 'September 26, 2018' while arXiv stamp is '22 Nov 2011' (auto-recompiled by arXiv; cite as 2011 preprint / Mathematika 59, 2013)."
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "source": "arXiv:1111.3092v4",
+      "scope": "Theorem 1.1 & 2.1 proofs (Brunn-Minkowski, Besicovitch-Eggleston total edge length >= 24, boundary strip limit)."
+    },
+    {
+      "id": "MAN-02",
+      "source": "arXiv:2407.07534v3",
+      "scope": "Theorem 3.2 (Mahler compactness + concentration compactness existence) and Theorem 4.3 (C^{1,1} obstacle regularity) for 1-cell periodic foams."
+    },
+    {
+      "id": "MAN-03",
+      "source": "arXiv:2407.07534v3",
+      "scope": "Proposition 5.1 & Remark 5.2 (no parallelohedron satisfies Plateau's laws) and Section 5.2 (24-cell honeycomb in R^4)."
+    },
+    {
+      "id": "MAN-04",
+      "source": "arXiv:2610.13975v1",
+      "scope": "Theorem 1.1 proof of the Rhombic Dodecahedral Conjecture for all 5 Fedorov types (negative descent Prop 4.1, 4-point determinant remainder Prop 5.3, tangency deficit Prop 6.1)."
+    },
+    {
+      "id": "MAN-05",
+      "source": "arXiv:1110.0402v1",
+      "scope": "Hales (2011/2013) computer-assisted framework for Bezdek's Strong Dodecahedral Conjecture (Voronoi cells only)."
+    },
+    {
+      "id": "MAN-06",
+      "source": "arXiv:2609.02384",
+      "scope": "Cesaroni-Novaga (Sep 2026) independent proof of fixed-volume Truncated Octahedral Conjecture (Theorem 1.1)."
+    },
+    {
+      "id": "MAN-07",
+      "source": "arXiv:2609.00997",
+      "scope": "Hales-Song (Sep 2026) independent proof of fixed-volume Truncated Octahedral Conjecture (Theorem 1.1)."
+    },
+    {
+      "id": "MAN-08",
+      "source": "arXiv:2406.12461",
+      "scope": "Nobili-Novaga (Jun 2024) periodic lattice tilings with unequal volumes (existence, regularity, planar honeycomb stability)."
+    }
+  ]
+}

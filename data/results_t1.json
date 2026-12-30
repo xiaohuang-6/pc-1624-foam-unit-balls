@@ -1,0 +1,94 @@
+{
+  "theorem": "T1_universal_bounds_and_benchmark_ladder",
+  "precision_dps": 80,
+  "benchmarks_inradius_1": {
+    "unit_ball_4pi": "12.56637061435917295385057",
+    "unit_ball_volume": "4.188790204786390984616858",
+    "bezdek_2011_convex_lb_24_over_sqrt3": "13.85640646055101834821957",
+    "isoperimetric_at_V_FCC": "15.35326634142010405299856",
+    "hales_strong_dodecahedral_lb": "16.65087308554653080721130",
+    "reg_dodec_volume": "5.550291028515510269070432",
+    "cesaroni_novaga_2026_fixed_vol_plus_gauss": "16.87324678134527633702250",
+    "cesaroni_novaga_2026_gap_pct_vs_RD": "0.573439835639",
+    "regular_rhombic_dodecahedron_12sqrt2": "16.97056274847714058562026",
+    "hcp_trapezoidal_rhombic_dodecahedron_12sqrt2": "16.97056274847714058562026",
+    "fcc_volume_4sqrt2": "5.656854249492380195206755",
+    "kepler_density_pi_over_sqrt18": "0.7404804896930610411693135",
+    "excess_volume_FCC_minus_ball": "1.468064044705989210589897",
+    "bcc_truncated_octahedron": "17.85640646055101834821957",
+    "bcc_volume_at_inrad_1": "6.158402871356008154764254",
+    "bcc_packing_density": "0.6801747615878316939727793",
+    "cn_2024_kelvin_lower_bound_0998_TO": "17.82069364762991631152313",
+    "hexagonal_prism_12sqrt3": "20.78460969082652752232936",
+    "circumscribed_cube_24": "24.00000000000000000000000",
+    "a15_equal_ball_density_pi_over_6": "0.5235987755982988730771072",
+    "wp_scaled_est_4x5p288": "21.1520000000"
+  },
+  "double_counting_theorem": {
+    "universal_measurable_lb": "12.56637061435917295385057",
+    "cap_double_counting_identity": "S_bar = S_cap_bar + S_free_bar >= max(4*pi, 8*pi*alpha_bar)",
+    "swiss_cheese_alpha1_lb_8pi": "25.13274122871834590770115",
+    "alpha_bar_threshold_to_exceed_bezdek_convex": "0.551328895421792050",
+    "alpha_bar_threshold_to_exceed_RD": "0.675237237117829552",
+    "swiss_cheese_vs_naive_jensen": {
+      "10": {
+        "naive_jensen_avg": "14.7373324052133",
+        "true_double_count_lb": "22.6194671058465"
+      },
+      "100": {
+        "naive_jensen_avg": "13.8119871192212",
+        "true_double_count_lb": "24.8814138164312"
+      },
+      "10000": {
+        "naive_jensen_avg": "12.8551131272853",
+        "true_double_count_lb": "25.1302279545955"
+      },
+      "1000000": {
+        "naive_jensen_avg": "12.6288247079769",
+        "true_double_count_lb": "25.1327160959771"
+      }
+    },
+    "note": "Nonconvex measurable cells can have S_bar strictly above 4*pi whenever mean ball-contact fraction alpha_bar > 1/2 (e.g. alpha_bar > 0.6752 exceeds 12*sqrt(2)). Closing the gap from 4*pi (12.5664) to 16.95745 without convexity remains strictly open."
+  },
+  "bezdek_2011_cotangent_lemma_check": {
+    "3": {
+      "k_cot_pi_over_k": "1.73205080756888",
+      "k_over_sqrt3": "1.73205080756888",
+      "margin": "0e-79"
+    },
+    "4": {
+      "k_cot_pi_over_k": "4.00000000000000",
+      "k_over_sqrt3": "2.30940107675850",
+      "margin": "1.69059892324"
+    },
+    "5": {
+      "k_cot_pi_over_k": "6.88190960235587",
+      "k_over_sqrt3": "2.88675134594813",
+      "margin": "3.99515825641"
+    },
+    "6": {
+      "k_cot_pi_over_k": "10.3923048454133",
+      "k_over_sqrt3": "3.46410161513775",
+      "margin": "6.92820323028"
+    },
+    "8": {
+      "k_cot_pi_over_k": "19.3137084989848",
+      "k_over_sqrt3": "4.61880215351701",
+      "margin": "14.6949063455"
+    },
+    "12": {
+      "k_cot_pi_over_k": "44.7846096908265",
+      "k_over_sqrt3": "6.92820323027551",
+      "margin": "37.8564064606"
+    }
+  },
+  "reg_dodec_exact_radical": "30*(3 - sqrt(5))*sqrt(5 - 2*sqrt(5))",
+  "checks": {
+    "dodec_3V_over_S_eq_1": true,
+    "rd_3V_over_S_eq_1": true,
+    "to_formula_match": true,
+    "dodec_sym_arb_match": true,
+    "swiss_expr_exact": true,
+    "chain_rhs_exact": true
+  }
+}

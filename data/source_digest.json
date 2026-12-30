@@ -1,0 +1,38 @@
+{
+  "source_sha256": {
+    "arxiv_1111_3092_pdf": "e157fb1c672e809e19a33c6f286b7f6b3387a18050f8c54521c3ff5757f2a281",
+    "arxiv_2407_07534_pdf": "cd0c2f59e26cd978ced75732443ddb4b2a94c3ffe3b63711f419770da53b8b02",
+    "arxiv_2610_13975_pdf": "878b32860506f89444ec88274d8b630507b50c54d8b2d33f637333c50392f8d0",
+    "arxiv_1110_0402_pdf": "f7cdf89d43f5900e3bbcd0684b853d653960b9752d707ee34967ccc64f5bdc4b",
+    "arxiv_2609_02384_pdf": "356fc0aa43c32f9d692bf90cd6c4d609522fde3b907009e244b28314518c9668",
+    "arxiv_2609_00997_pdf": "3c3cc92559e9c351b5985af00bbf83b7909030eea556a82d990a34749ef39d4e",
+    "arxiv_2406_12461_pdf": "3cee933fc4dc5fefa13759d16bf4e02674646b4505cb47edae4b187f3a9d10f5",
+    "brakke_williams_html": "dc5edd4d37d254fd926d0deae9b0d8d5cd7ff8c797b44a6761c9a7bdd8ce83f1"
+  },
+  "extracted_claims": {
+    "bezdek_1111_convex_lb": "13.8564",
+    "bezdek_1111_rd": "16.9705",
+    "bezdek_1111_dodec": "16.6508",
+    "bezdek_1111_brakke_pcomm": "16.95753",
+    "brakke_web_williams": "16.95745",
+    "brakke_web_kelvin": "17.82797",
+    "brakke_web_rd": "16.97056",
+    "cn_2407_to": "17.856",
+    "cn_2407_kelvin_ratio": "0.998",
+    "cn_2407_kelvin_lb": "17.82",
+    "cn_2407_dup_bezdek_ref_found": true,
+    "cn_2610_fixed_vol_gauss": "16.873247",
+    "cn_2610_rd": "16.970563",
+    "cn_2610_gap_pct": "0.57",
+    "cn_2610_dodec": "16.6508",
+    "pc1624_card_brakke": "16.95753",
+    "literal_presence_checks": {
+      "brakke_16p95745_present": true,
+      "brakke_17p82797_present": true,
+      "bezdek_16p95753_present": true,
+      "bezdek_2018_stamp_on_2011_arXiv": true,
+      "cn2610_16p873247_present": true,
+      "cn2610_0p57_present": true
+    }
+  }
+}

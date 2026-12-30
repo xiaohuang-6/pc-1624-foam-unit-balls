@@ -1,0 +1,148 @@
+{
+  "theorem": "T3_cesaroni_novaga_2026_K4_and_BCT_convex_cone",
+  "precision_dps": 80,
+  "k4_identities_verified": {
+    "eq10_cut_sum": true,
+    "eq12_matrix_tree_eq_D": true,
+    "eq13_sum_qc_eq_3D": true,
+    "eq82_rank1_cut_normal_identity": true,
+    "eq88_w4_squared_formula": true,
+    "fcc_ratio_exact": "12*sqrt(2)",
+    "bcc_ratio_exact": "4 + 8*sqrt(3)"
+  },
+  "prop53_and_prop61_spot_checks": [
+    {
+      "omega": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "detQ_unscaled": "256",
+      "R_eq41": "256",
+      "rhs_prop53": "64",
+      "prop61_lhs_minus_rhs": "2.512265521468e-01",
+      "N_scaled_gt_3_over_sqrt2": "2.875000000000"
+    },
+    {
+      "omega": [
+        "1",
+        "2",
+        "1",
+        "3",
+        "1",
+        "2"
+      ],
+      "detQ_unscaled": "4284",
+      "R_eq41": "4166",
+      "rhs_prop53": "2080/3",
+      "prop61_lhs_minus_rhs": "2.613604880705e-01",
+      "N_scaled_gt_3_over_sqrt2": "2.905401807771"
+    },
+    {
+      "omega": [
+        "3/2",
+        "1",
+        "2",
+        "1",
+        "5/2",
+        "1"
+      ],
+      "detQ_unscaled": "2876",
+      "R_eq41": "14241/8",
+      "rhs_prop53": "4632/13",
+      "prop61_lhs_minus_rhs": "1.718313235893e-01",
+      "N_scaled_gt_3_over_sqrt2": "2.636814314328"
+    }
+  ],
+  "bct_fcc_to_bcc_path": {
+    "dV_dt_at_FCC_minus": "-2*sqrt(2)",
+    "dV_dt_at_FCC_plus": "4*sqrt(2)",
+    "dS_dt_at_FCC_minus": "-4*sqrt(2)",
+    "dS_dt_at_FCC_minus_val": "-5.656854249492381",
+    "dS_dt_at_FCC_plus": "8*sqrt(2)",
+    "dS_dt_at_FCC_plus_val": "11.313708498984761",
+    "dS_left_fd_check": "-5.656854249492",
+    "dS_right_fd_check": "11.313708498985",
+    "corner_strict_local_min": true,
+    "table": [
+      {
+        "c_over_a": "0.70710678",
+        "S_voronoi": "17.8564064605510",
+        "V_cell": "6.15840287135601"
+      },
+      {
+        "c_over_a": "0.75",
+        "S_voronoi": "17.8347012947259",
+        "V_cell": "6.14400000000000"
+      },
+      {
+        "c_over_a": "0.80",
+        "S_voronoi": "17.7576439612966",
+        "V_cell": "6.09458582979926"
+      },
+      {
+        "c_over_a": "0.85",
+        "S_voronoi": "17.6292725932196",
+        "V_cell": "6.01589243630110"
+      },
+      {
+        "c_over_a": "0.90",
+        "S_voronoi": "17.4533832391301",
+        "V_cell": "5.91350039003270"
+      },
+      {
+        "c_over_a": "0.95",
+        "S_voronoi": "17.2330165429787",
+        "V_cell": "5.79237392411831"
+      },
+      {
+        "c_over_a": "0.98",
+        "S_voronoi": "17.0804657186172",
+        "V_cell": "5.71253688928510"
+      },
+      {
+        "c_over_a": "1.0",
+        "S_voronoi": "16.9705627484771",
+        "V_cell": "5.65685424949238"
+      },
+      {
+        "c_over_a": "1.02",
+        "S_voronoi": "17.1973860075290",
+        "V_cell": "5.76999133448223"
+      },
+      {
+        "c_over_a": "1.05",
+        "S_voronoi": "17.5395327339413",
+        "V_cell": "5.93969696196700"
+      },
+      {
+        "c_over_a": "1.10",
+        "S_voronoi": "18.1141709383036",
+        "V_cell": "6.22253967444162"
+      },
+      {
+        "c_over_a": "1.20",
+        "S_voronoi": "19.2760712254136",
+        "V_cell": "6.78822509939086"
+      }
+    ],
+    "note": "Exact corner slopes dS/dt(1-) < 0 and dS/dt(1+) > 0 confirm FCC is a sharp conical minimum in the convex BCT family \u2014 explaining quantitatively why any O(eps) lattice stretch fighting symmetry-breaking Williams popping must overcome a finite O(eps) convex penalty."
+  },
+  "checks": {
+    "eq10_zero": true,
+    "eq12_zero": true,
+    "eq13_zero": true,
+    "eq82_zero": true,
+    "eq88_zero": true,
+    "fcc_12sqrt2": true,
+    "bcc_4_2s3_1": true,
+    "bct_left_slope_neg": true,
+    "bct_right_slope_pos": true,
+    "bct_sup_at_1": true,
+    "bct_sub_at_1": true,
+    "bct_sub_at_bcc": true
+  }
+}

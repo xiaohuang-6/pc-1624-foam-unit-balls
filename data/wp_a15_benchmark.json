@@ -1,0 +1,16 @@
+{
+  "type_I_count": 2,
+  "type_I_volume": 0.9765625000000001,
+  "type_I_area": 5.240784322265131,
+  "type_I_inradius": 0.5590169943749475,
+  "type_II_count": 6,
+  "type_II_volume": 1.0078125000000002,
+  "type_II_area": 5.313105777588924,
+  "type_II_inradius": 0.5,
+  "common_max_equal_ball_radius": 0.5,
+  "avg_volume": 1.0000000000000002,
+  "avg_area_flat": 5.295025413757976,
+  "flat_isop_ratio_S_over_V23": 5.295025413757975,
+  "scaled_to_unit_ball_area_flat": 21.180101655031905,
+  "equal_ball_packing_density": 0.5235987755982987
+}

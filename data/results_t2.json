@@ -1,0 +1,71 @@
+{
+  "theorem": "T2_elementary_draped_popping_and_cavity_nogo",
+  "precision_dps": 80,
+  "flat_face_unfeasible_trap": {
+    "A_tot_formula": "4*d**2 + 4*sqrt(2)*(1 - d) + (8*d + 8)*sqrt((1 - d)**2 + 1)",
+    "series_dA": "d**2*(4 - 3*sqrt(2)) + 3*sqrt(2)*d**3/2 + 11*sqrt(2)*d**4/16 + O(d**5)",
+    "c1": "0",
+    "c2_exact": "4 - 3*sqrt(2)",
+    "c2_value": "-0.2426406871192851464050662",
+    "d_star": "0.072911556985842446215",
+    "dA_raw_star": "-0.00043955156843032285177",
+    "A_raw_star": "16.970123196908710263",
+    "r_min_ratio_star": "0.99928502065822680625",
+    "A_cert_after_rescale_star": "16.994415821916859111",
+    "note": "CRITICAL CATCH: flat tilted trapezoid x-(1-d)z=d dips inside the unit ball by d^2/(4*sqrt(2)), so naive global rescaling erases the raw gain (A_cert > 12*sqrt(2))."
+  },
+  "cylindrical_draped_competitor_no_trim": {
+    "series_dA": "d**2*(4 - 4*sqrt(2)) + 2*sqrt(2)*d**3/3 + sqrt(2)*d**4/4 + O(d**5)",
+    "scan_dA": {
+      "0.0": "0e-78",
+      "0.01": "-0.000164739069767662",
+      "0.02": "-0.000655142319577377",
+      "0.03": "-0.00146542402593115",
+      "0.05": "-0.00402204168214744",
+      "0.08": "-0.0101063210789398",
+      "0.10": "-0.0155893234659935"
+    }
+  },
+  "exact_watertight_draped_popping_theorem": {
+    "series_dA": "d**2*(4 - 3*sqrt(2)) + 4*sqrt(2)*d**3/3 + O(d**4)",
+    "d_star": "0.080563599736330172161",
+    "A_star_certified_le": "16.97002112793594541529",
+    "dA_star_vs_12sqrt2": "-0.00054162054119517033208",
+    "xt_star": "0.958027471123678137",
+    "zt_star": "0.956186827490884545",
+    "min_ball_dist_sq_check_ge_2": 1.9999999999999996,
+    "min_zball_dist_sq_check_ge_2": 2.0,
+    "min_x_minus_z_ge_0": 0.0,
+    "strictly_below_12sqrt2": true,
+    "uncountable_aperiodic_family": true,
+    "note": "Elementary closed-form watertight surgery confined to the checkerboard of octahedral-hole cubes [-1,1]^3 + 2h with all 12 boundary edges fixed pointwise; valid independently for every choice a(h) in {x,y,z} (1-cell, 2-cell Williams, all 81 4-cell orbits, and 2^{aleph_0} aperiodic tilings), proving inf s(T) <= 16.9700211279 < 12*sqrt(2) WITHOUT Taylor's minimal-cone theorem or any mesh discretization."
+  },
+  "empty_cavity_nogo_2sided": {
+    "sphere_radius_r": {
+      "removed": "14.771513008089296186",
+      "added": "25.132741228718345908",
+      "net_cost": "10.361228220629049722"
+    },
+    "cube_halfside_a": {
+      "removed": "33.941125496954281171",
+      "added": "48.000000000000000000",
+      "net_cost": "14.058874503045718829"
+    },
+    "octahedron_radius_a": {
+      "removed": "5.6568542494923801952",
+      "added": "13.856406460551018348",
+      "net_cost": "8.1995522110586381530"
+    }
+  },
+  "checks": {
+    "coplanar_flat_trap": true,
+    "A_tot_eq_A_closed": true,
+    "flat_c2_exact": true,
+    "f_min_exact": true,
+    "draped_d0_eq_12sqrt2": true,
+    "ball_clearance_strictly_feasible": true,
+    "algebraic_zball_identity": true,
+    "algebraic_vert_identity": true,
+    "all_cavities_lose": true
+  }
+}

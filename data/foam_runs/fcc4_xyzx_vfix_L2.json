@@ -1,0 +1,33 @@
+{
+  "mesh": "data/meshes/fcc4_xyzx.mesh",
+  "refine": 2,
+  "use_balls": true,
+  "vol_fixed": true,
+  "scale": [1.000000000000000, 1.000000000000000, 1.000000000000000],
+  "shear": [0.000000000000000, 0.000000000000000, 0.000000000000000],
+  "n_balls": 4,
+  "R": 0.707106781186547,
+  "total_iters": 1782,
+  "area_raw": 16.881853339703135,
+  "area_cert": 22.241870906990478,
+  "r_min_ratio": 0.871213113189259,
+  "contact_area_frac": 0.000000000000000,
+  "min_edge": 0.024955962331130,
+  "max_edge": 0.961714936286556,
+  "min_angle_deg": 0.527752135882304,
+  "min_vol": 4.506362848841675,
+  "max_vol": 8.085547166245933,
+  "vol_spread": 3.579184317404257,
+  "n_active": 0,
+  "n_touch_verts": 0,
+  "n_contact_tris": 0,
+  "n_verts": 1060,
+  "n_tris": 2304,
+  "kkt_inf": 1.32983965e-01,
+  "kkt_l2": 6.14168184e-01,
+  "levels": [
+    {"level": 0, "n_verts": 52, "n_tris": 144, "area_raw": 16.859855620258855, "area_cert": 24.578610584304442, "r_min_ratio": 0.828224858199265, "contact_area_frac": 0.000000000000000, "kkt_inf": 1.94091073e-01},
+    {"level": 1, "n_verts": 244, "n_tris": 576, "area_raw": 16.832984560172978, "area_cert": 22.565049946629941, "r_min_ratio": 0.863698992434252, "contact_area_frac": 0.000000000000000, "kkt_inf": 4.34517747e-02},
+    {"level": 2, "n_verts": 1060, "n_tris": 2304, "area_raw": 16.881853339703135, "area_cert": 22.241870906990478, "r_min_ratio": 0.871213113189259, "contact_area_frac": 0.000000000000000, "kkt_inf": 1.32983965e-01}
+  ]
+}
